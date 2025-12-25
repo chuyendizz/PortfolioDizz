@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Xây dựng hệ thống phòng thủ Phishing sử dụng Machine Learning & Deep Learning",
+    "desc": "Đề tài tập trung xây dựng hệ thống phòng thủ chống tấn công phishing thông qua mô phỏng và phân tích URL/email phishing. Hệ thống sử dụng các mô hình Machine Learning (Random Forest, SVM) và Deep Learning (LSTM, CNN) được huấn luyện trên 64 đặc trưng của URL. Một ứng dụng chat thời gian thực được phát triển bằng Flask và Socket.IO, tích hợp NLP để tự động trích xuất và phân tích URL. Ngoài ra, đề tài triển khai mô hình phòng thủ nội bộ với pfSense Firewall, Squid Proxy, SquidGuard để lọc URL, kết hợp Suricata giám sát và phát hiện xâm nhập mạng. (03/2023 – 05/2023)",
+    "image": "phishing-ml-dl",
+    "category": "machine-learning",
+    "date": "07/2024 – nay",
+    "links": {
+      "view": "",
+      "code": ""
+    }
+  },
+  {
+    "name": "Mô phỏng tấn công và ngăn chặn leo thang đặc quyền với Wazuh",
+    "desc": "Đề tài tập trung mô phỏng các kịch bản leo thang đặc quyền (Privilege Escalation) dựa trên những lỗ hổng bảo mật phổ biến (CVEs) nhằm nghiên cứu cơ chế phát hiện và phòng thủ trong môi trường mạng nội bộ. Các tình huống được triển khai trên hệ thống máy ảo với Linux và Windows. Về phòng thủ, hệ thống sử dụng Wazuh như một nền tảng SIEM để thu thập, phân tích log và phát hiện hành vi bất thường liên quan đến leo thang đặc quyền, kết hợp pfSense Firewall nhằm kiểm soát truy cập và tăng cường bảo mật tổng thể cho hạ tầng mạng. (10/2023 – 11/2023)",
+    "image": "cyber-security",
+    "date": "07/2024 – nay",
+    "category": "cyber-security",
+    "links": {
+      "view": "",
+      "code": ""
+    }
+  },
+  {
+    "name": "Phòng thủ XSS & SQL Injection sử dụng Machine Learning",
+    "desc": "Đề tài tập trung xây dựng hệ thống phát hiện và ngăn chặn các cuộc tấn công XSS (Cross-Site Scripting) và SQL Injection (SQLi) bằng cách ứng dụng các mô hình Machine Learning và Deep Learning. Dữ liệu tấn công được thu thập từ các bộ dữ liệu công khai kết hợp mô phỏng thực tế, sau đó tiền xử lý và trích xuất đặc trưng để huấn luyện các mô hình như Random Forest, SVM, LSTM và CNN. Hệ thống được tích hợp vào ứng dụng web thông qua Flask hoặc Django, cho phép phát hiện và chặn các truy vấn độc hại theo thời gian thực, góp phần nâng cao mức độ bảo mật cho ứng dụng web. (07/2024 – nay)",
+    "image": "xss-sqli-ml",
+    "category": "ai-security",
+    "date": "07/2024 – nay",
+    "links": {
+      "view": "",
+      "code": ""
+    }
+  }
+]

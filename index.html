@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords"
+    content="Trần Trọng Minh Phúc, portfolio, jigar, full stack dev, personal portfolio lifecodes, portfolio design, portfolio website, personal portfolio" />
+  <meta name="description" content="Welcome to Jigar's Portfolio. Full-Stack Web Developer and Android App Developer" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
+    integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Favicon -->
+  <link id='favicon' rel="shortcut icon" href="./assets/images/favicon.png" type="image/x-png">
+  <title>Portfolio | Trần Trọng Minh Phúc</title>
+</head>
+
+<body oncontextmenu="return false">
+
+  <!-- pre loader -->
+  <!-- <div class="loader-container">
+  <img draggable="false" src="./assets/images/preloader.gif" alt="">
+</div> -->
+
+  <!-- navbar starts -->
+  <header>
+    <a href="/" class="logo"><i class="fab fa-node-js"></i> Portfolio</a>
+
+    <div id="menu" class="fas fa-bars"></div>
+    <nav class="navbar">
+      <ul>
+        <li><a class="active" href="#home">Trang Chủ</a></li>
+        <li><a href="#about">Về Bản Thân</a></li>
+        <li><a href="#skills">Kỹ Năng</a></li>
+        <li><a href="#education">Học Vấn</a></li>
+        <li><a href="#work">Dự Án</a></li>
+        <li><a href="#experience">Thế Mạnh</a></li>
+        <li><a href="#contact">Liên Hệ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- navbar ends -->
+
+
+  <!-- hero section starts -->
+  <section class="home" id="home">
+    <div id="particles-js"></div>
+
+    <div class="content">
+      <h2>Chào Mọi Người,<br /> Tôi là <span>Trần Trọng Minh Phúc</span></h2>
+      <p>Tôi đang theo đuổi <span class="typing-text"></span></p>
+      <a href="#about" class="btn"><span>Về Bản Thân</span>
+        <i class="fas fa-arrow-circle-down"></i>
+      </a>
+      <div class="socials">
+        <ul class="social-icons">
+          <li><a class="linkedin" aria-label="LinkedIn" href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+          </li>
+          <li><a class="github" aria-label="GitHub" href="https://github.com/jigar-sable" target="_blank"><i
+                class="fab fa-github"></i></a></li>
+          <li><a class="telegram" aria-label="Telegram" href="https://t.me/lifecode5" target="_blank"><i
+                class="fab fa-telegram-plane"></i></a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="image">
+      <img draggable="false" class="tilt" src="./assets/images/hero.png" alt="">
+    </div>
+  </section>
+  <!-- hero section ends -->
+
+
+  <!-- about section starts -->
+  <section class="about" id="about">
+    <h2 class="heading"><i class="fas fa-user-alt"></i> Về <span>Bản Thân</span></h2>
+
+    <div class="row">
+
+      <div class="image">
+        <img draggable="false" class="tilt" src="./assets/images/profile2.jpg" alt="">
+      </div>
+      <div class="content">
+        <h3>Tôi là Trần Trọng Minh Phúc</h3>
+        <span class="tag">Kỹ sư bảo mật hạ tầng mạng</span>
+
+        <p>Tôi là Phúc, hiện đang
+          muốn ứng tuyển cho vị trí thực tập trong
+          lĩnh vực an ninh mạng. Tôi đặc biệt quan
+          tâm đến mảng SOC, mong muốn trở
+          thành một SOC Analyst trong tương lai.
+          Tôi có thể làm việc trong môi trường áp
+          lực cao Em luôn mong muốn học hỏi từ
+          các tình huống thực tế để nâng cao kỹ
+          năng và đóng góp vào việc bảo vệ hệ
+          thống thông tin của tổ chức </p>
+
+        <div class="box-container">
+          <div class="box">
+            <p><span> email : </span> trantrongtien02@gmail.com</p>
+            <p><span> vị trí : </span> 12 Nguyễn Bỉnh Khiêm, Q1, TPHCM</p>
+          </div>
+        </div>
+
+        <div class="resumebtn">
+          <a href="./cv.pdf" target="_blank" class="btn"><span>CV</span>
+            <i class="fas fa-chevron-right"></i>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- about section ends -->
+
+  <!-- skills section starts -->
+  <section class="skills" id="skills">
+
+    <h2 class="heading"><i class="fas fa-laptop-code"></i> <span>Kỹ Năng</span></h2>
+
+    <div class="container">
+      <div class="row" id="skillsContainer">
+
+
+      </div>
+    </div>
+  </section>
+  <!-- skills section ends -->
+
+
+  <!-- education section starts -->
+  <section class="education" id="education">
+
+    <h1 class="heading"><i class="fas fa-graduation-cap"></i> Học Vấn <span>Của Tôi</span></h1>
+
+    <p class="qoute">Giáo dục không phải là việc học mỗi lý thuyết, mà là việc rèn luyện trí óc để tư duy.</p>
+
+    <div class="box-container">
+
+      <div class="box">
+        <div class="image">
+          <img draggable="false" src="./assets/images/educat/college.jpg" alt="">
+        </div>
+        <div class="content">
+          <h3>Bachelor of Engineering in Information Technology</h3>
+          <p>Đại Học Công Nghệ Thành Phố Hồ Chí Minh | HUTECH</p>
+          <h4>2021-Hiện Tại</h4>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="work" id="work">
+
+    <h2 class="heading"><i class="fas fa-laptop-code"></i> Dự Án <span>Của Tôi</span></h2>
+
+    <div class="box-container">
+
+    </div>
+  </section>
+
+  <!-- experience section starts -->
+  <section class="experience" id="experience">
+
+    <h2 class="heading"><i class="fas fa-briefcase"></i> Thế Mạnh Của Tôi </h2>
+
+    <div class="timeline">
+
+      <!-- English -->
+      <div class="container right">
+        <div class="content">
+          <div class="tag">
+            <h2>Tiếng Anh</h2>
+          </div>
+          <div class="desc">
+            <h3>TOEIC 865</h3>
+            <p>
+              Có khả năng đọc hiểu sách và tài liệu chuyên ngành bằng tiếng Anh một cách dễ dàng.
+              Giao tiếp tiếng Anh cơ bản ở mức khá trở lên.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Communication -->
+      <div class="container left">
+        <div class="content">
+          <div class="tag">
+            <h2>Kỹ năng giao tiếp</h2>
+          </div>
+          <div class="desc">
+            <p>
+              Giao tiếp tốt, làm việc nhóm hiệu quả.
+              Khả năng ghi nhớ tốt, tiếp thu nhanh và phối hợp trong môi trường tập thể.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Professional Skills -->
+      <div class="container right">
+        <div class="content">
+          <div class="tag">
+            <h2>Kỹ năng chuyên môn</h2>
+          </div>
+          <div class="desc">
+            <ul>
+              <p>Phân tích nhật ký hệ thống (Log Analysis)</p>
+              <p>Sử dụng và quản trị hệ thống SIEM</p>
+              <p>Xử lý và phản hồi sự cố (Incident Response)</p>
+              <p>Phân tích phần mềm độc hại (Malware Analysis)</p>
+              <p>Kiến thức về điều tra số (Digital Forensics)</p>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Working Skills -->
+      <div class="container left">
+        <div class="content">
+          <div class="tag">
+            <h2>Kỹ năng làm việc</h2>
+          </div>
+          <div class="desc">
+            <ul>
+              <p>Sử dụng đa dạng công cụ đáp ứng yêu cầu từng dự án</p>
+              <p>Làm việc tốt dưới áp lực cao</p>
+              <p>Tư duy phản biện và phân tích logic</p>
+              <p>Có khả năng mô hình hóa và triển khai ý tưởng</p>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Working Attitude -->
+      <div class="container right">
+        <div class="content">
+          <div class="tag">
+            <h2>Thái độ làm việc</h2>
+          </div>
+          <div class="desc">
+            <ul>
+              <p>Có tinh thần trách nhiệm cao</p>
+              <p>Tuân thủ thời gian, quản lý thời gian tốt</p>
+              <p>Không ngại khó khăn, trung thực</p>
+              <p>Luôn mong muốn học hỏi và cống hiến</p>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soft Skills -->
+      <div class="container left">
+        <div class="content">
+          <div class="tag">
+            <h2>Kỹ năng mềm</h2>
+          </div>
+          <div class="desc">
+            <p>
+              Vận động viên cầu lông chuyên nghiệp – đội tuyển cầu lông tỉnh Khánh Hòa.
+              Rèn luyện tính kỷ luật, tinh thần đồng đội và khả năng chịu áp lực cao.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- experience section ends -->
+
+  <!-- contact section starts -->
+  <section class="contact" id="contact">
+
+    <h2 class="heading"><i class="fas fa-headset"></i> Để Lại <span>Lời Nhắn</span></h2>
+
+    <div class="container">
+      <div class="content">
+        <div class="image-box">
+          <img draggable="false" src="./assets/images/contact1.png" alt="">
+        </div>
+        <form id="contact-form">
+
+          <div class="form-group">
+            <div class="field">
+              <input type="text" name="name" placeholder="Họ Tên" required>
+              <i class='fas fa-user'></i>
+            </div>
+            <div class="field">
+              <input type="text" name="email" placeholder="Email" required>
+              <i class='fas fa-envelope'></i>
+            </div>
+            <div class="field">
+              <input type="text" name="phone" placeholder="Điện Thoại">
+              <i class='fas fa-phone-alt'></i>
+            </div>
+            <div class="message">
+              <textarea placeholder="Tin Nhắn" name="message" required></textarea>
+              <i class="fas fa-comment-dots"></i>
+            </div>
+          </div>
+          <div class="button-area">
+            <button type="submit">
+              Lưu <i class="fa fa-paper-plane"></i></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+  <!-- contact section ends -->
+
+
+  <!-- footer section starts -->
+  <section class="footer">
+
+    <div class="box-container">
+
+      <div class="box">
+        <h3>Trần Trọng Minh Phúc</h3>
+        <p>TCảm ơn bạn đã ghé thăm website portfolio cá nhân của tôi. Hãy kết nối với tôi qua các mạng xã hội.
+          <br /><br />
+          Luôn không ngừng vươn lên 🚀. Kết nối với tôi qua các đường link!
+        </p>
+      </div>
+
+      <div class="box">
+        <h3>Liên kết nhanh</h3>
+        <a href="#home"><i class="fas fa-chevron-circle-right"></i> Trang Chủ</a>
+        <a href="#about"><i class="fas fa-chevron-circle-right"></i> Về Bản Thân</a>
+        <a href="#skills"><i class="fas fa-chevron-circle-right"></i> Thế Mạnh</a>
+        <a href="#education"><i class="fas fa-chevron-circle-right"></i> học vấn</a>
+        <a href="#work"><i class="fas fa-chevron-circle-right"></i> dự án</a>
+        <a href="#experience"><i class="fas fa-chevron-circle-right"></i> Thế Mạnh</a>
+      </div>
+
+      <div class="box">
+        <h3>Thông tin liên lạc</h3>
+        <p> <i class="fas fa-phone"></i>0915-118-176</p>
+        <p> <i class="fas fa-envelope"></i>trantrongtien02@gmail.com</p>
+        <p> <i class="fas fa-map-marked-alt"></i>12 Nguyễn Bỉnh Khiêm, Q1, TPHCM</p>
+        <div class="share">
+
+          <a href="https://www.linkedin.com/in/jigar-sable" class="fab fa-linkedin" aria-label="LinkedIn"
+            target="_blank"></a>
+          <a href="https://github.com/jigar-sable" class="fab fa-github" aria-label="GitHub" target="_blank"></a>
+          <a href="mailto:trantrongtien02@gmail.com" class="fas fa-envelope" aria-label="Mail" target="_blank"></a>
+        </div>
+      </div>
+    </div>
+
+    <h1 class="credit">Thiết kế với <i class="fa fa-heart pulse"></i> bởi
+      Trần Trọng Minh Phúc</h1>
+
+  </section>
+
+  <a href="#home" aria-label="ScrollTop" class="fas fa-angle-up" id="scroll-top"></a>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
+    integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js"
+    integrity="sha512-1KbKusm/hAtkX5FScVR5G36wodIMnVd/aP04af06iyQTkD17szAMGNmxfNH+tEuFp3Og/P5G32L1qEC47CZbUQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <script src="./assets/js/particles.min.js"></script>
+  <script src="./assets/js/app.js"></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"
+    integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+
+  <script src="./assets/js/script.js"></script>
+
+</body>
+
+</html>
